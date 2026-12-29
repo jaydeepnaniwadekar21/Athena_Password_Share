@@ -1,0 +1,6 @@
+{
+  "name": "Athena Cybercraft Aegis Vault",
+  "description": "Zero-knowledge client-side password encryption and decryption workbench for Athena Cybercraft Aegis Pvt Ltd employees using AES-256-GCM and PBKDF2-SHA256.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
